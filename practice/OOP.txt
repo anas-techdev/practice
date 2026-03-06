@@ -1,0 +1,11 @@
+programming paradigms
+ - functional paradigms ()
+ - OOP ()
+ - procedural paradigm (function + oop)
+
+Pillars of OOP 
+ 1. Abstraction
+ 2. Inheritance
+ 3. polymorphism
+ 4. Encapsulation
+
